@@ -1,0 +1,21 @@
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+
+
+
+section{
+    background-image: url("/images/bg.jpg");
+    background-size: cover; 
+    background-position: center;
+    object-fit: fill;
+}
+
+
+.app-title{
+    font-size: 16px;
+    font-weight: 400;
+    
+    color: white;
+}
