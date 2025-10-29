@@ -6,30 +6,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clinic Login</title>
 
-     <!-- google fonts -->
+    <!-- google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 
 
     <link rel="stylesheet" href="css/bootstrap.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="/css/style.css">
 
-   
+
 </head>
 
 <body>
 
     <section class="login-form min-vh-100 d-flex justify-content-center align-items-center flex-column ">
-        
-            <h1 class="app-title">Our Clinic</h1>
-            <div class="card text-center w-50">
-                <div class="card-body">
-                    <h2>Welcome back!</h2>
-                </div>
-            </div>
 
-        
+        <h1 class="app-title pb-3">Our Clinic</h1>
+        <div class="card text-center w-50">
+            <div class="card-body">
+                <h2 class="login-title text-white"><span class="text-primary">Welcome</span> back!</h2>
+
+                <div class="container">
+                <form class="text-start text-white">
+                    <div class="mb-3">
+                        <label for="exampleInputEmail1" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Eg. info@example.com">
+                        <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleInputPassword1" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="exampleInputPassword1" placeholder="*****">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+                </div>
+
+
+            </div>
+        </div>
+
+
 
     </section>
     <script src="js/bootstrap.js"></script>
